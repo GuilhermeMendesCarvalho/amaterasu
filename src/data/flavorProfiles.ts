@@ -1,38 +1,40 @@
 // src/data/flavorProfiles.ts
-import { Flame, Wind, ThermometerSun, Layers } from 'lucide-react';
-import type { FlavorProfileMap } from '../types/FlavorProfile';
+import { Cookie, Heart, Star } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
-export const FLAVOR_PROFILES: FlavorProfileMap = {
-  TEMAKI: {
-    id: 'temaki',
-    label: 'Temakis',
-    icon: Flame,
-    color: 'text-purple-500',
-    description: 'Cones artesanais de alga crocante recheados até a borda.',
-    phrase: 'A experiência clássica do handroll com recheios generosos.'
+export interface FlavorProfile {
+  id: string;
+  label: string;
+  icon: LucideIcon;
+  color: string;
+  description: string;
+  phrase: string;
+}
+
+export const FLAVOR_PROFILES: Record<string, FlavorProfile> = {
+  CLASSICOS: {
+    id: "classicos",
+    label: "Clássicos",
+    icon: Cookie,
+    color: "text-rose-400",
+    description:
+      "A receita original americana. Crocantes por fora, macios por dentro.",
+    phrase: "O sabor da nostalgia em cada mordida.",
   },
-  FRESCO: {
-    id: 'fresco',
-    label: 'Fresco',
-    icon: Wind,
-    color: 'text-cyan-400',
-    description: 'Sushis tradicionais: Nigiris, Hossomakis e Uramakis.',
-    phrase: 'Leveza, peixe fresco e o sabor autêntico da tradição.'
+  RECHEADOS: {
+    id: "recheados",
+    label: "Recheados",
+    icon: Heart,
+    color: "text-rose-500",
+    description: "Explosão de sabor. Recheios cremosos que derretem na boca.",
+    phrase: "Para quem não se contenta com pouco.",
   },
-  HOT: {
-    id: 'hot',
-    label: 'Hot',
-    icon: ThermometerSun,
-    color: 'text-orange-500',
-    description: 'Crocância, temperatura e conforto.',
-    phrase: 'O abraço do sushi frito e maçaricado na temperatura perfeita.'
+  ESPECIAIS: {
+    id: "especiais",
+    label: "Especiais",
+    icon: Star,
+    color: "text-fuchsia-400",
+    description: "Edições limitadas e sabores gourmet exclusivos da Wings.",
+    phrase: "Uma experiência gastronômica única.",
   },
-  COMBINADOS: {
-    id: 'combinados',
-    label: 'Combinados',
-    icon: Layers,
-    color: 'text-amber-500',
-    description: 'Seleções completas do chef para compartilhar.',
-    phrase: 'A melhor forma de degustar o Amaterasu em sua plenitude.'
-  }
 };

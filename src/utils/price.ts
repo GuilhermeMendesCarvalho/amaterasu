@@ -1,5 +1,5 @@
 // src/utils/price.ts
-
 export const formatPrice = (price: string): number => {
-  return parseFloat(price.replace(',', '.'));
+  if (typeof price !== "string") return 0;
+  return parseFloat(price.replace(",", "."));
 };

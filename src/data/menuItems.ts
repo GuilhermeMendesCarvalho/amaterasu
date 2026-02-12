@@ -1,124 +1,65 @@
 // src/data/menuItems.ts
-import type { MenuItem } from '../types/MenuItem';
+import type { Product } from "../types/Product";
 
-export const MENU_ITEMS: MenuItem[] = [
-  // --- TEMAKIS ATUALIZADOS ---
+export const MENU_ITEMS: Product[] = [
   {
     id: 1,
-    category: 'Temaki',
-    name: 'Temaki Filadélfia',
-    description: 'O clássico indispensável. Cubos generosos de salmão fresco, cream cheese de alta densidade e cebolinha.',
-    price: '32,90',
-    tag: 'Clássico',
-    profile: ['temaki'],
-    ingredients: ['Salmão fresco', 'Cream Cheese', 'Cebolinha', 'Arroz Shari', 'Gergelim'],
-    obs: 'Cru • Tamanho Grande',
-    imageType: 'salmon'
+    category: "Cookies",
+    name: "NYC Cookie",
+    description:
+      "Inspirado nas padarias de Nova York, esse cookie traz uma massa amanteigada, macia por dentro e levemente crocante por fora, carregada de generosas gotas de chocolate blend que derretem a cada mordida. Clássico, intenso e cheio de personalidade.",
+    price: "18,00",
+    tag: "Clássico",
+    profile: ["classicos"],
+    ingredients: ["Massa Amanteigada", "Chocolate Blend", "Baunilha"],
+    obs: "Aquecer 10s para o chocolate derreter",
+    imageType: "nyc",
+    videoUrl: "https://www.youtube.com/embed/IYfl5V18ORw",
   },
   {
     id: 2,
-    category: 'Temaki',
-    name: 'Temaki Salmão Grelhado',
-    description: 'Sabor defumado e intenso. Salmão grelhado desfiado, cream cheese, tarê e gergelim.',
-    price: '34,90',
-    tag: 'Quente',
-    profile: ['temaki', 'hot'],
-    ingredients: ['Salmão Grelhado', 'Cream Cheese', 'Tarê', 'Arroz Shari', 'Gergelim'],
-    obs: 'Maçaricado • Recheio Morno',
-    imageType: 'fried'
-  },
-
-  // --- SUSHIS TRADICIONAIS (Perfil Fresco) ---
-  {
-    id: 10,
-    category: 'Tradicionais',
-    subcategory: 'Nigiri',
-    name: 'Nigiri de Salmão',
-    description: 'A elegância simples. Lâmina de salmão fresco sobre arroz shari moldado à mão.',
-    price: '24,90',
-    tag: 'Tradicional',
-    profile: ['fresco'],
-    ingredients: ['Salmão Premium', 'Arroz Shari'],
-    obs: 'Dupla (2 unidades)',
-    imageType: 'nigiri'
+    category: "Cookies Recheados",
+    name: "Nutella",
+    description:
+      "Cookie de massa macia com gotas de chocolate nobre e recheio generoso de Nutella, cremoso e marcante. Um sabor direto, envolvente e perfeito para quem ama chocolate de verdade.",
+    price: "18,00",
+    tag: "Best Seller",
+    profile: ["recheados"],
+    ingredients: ["Nutella Pura", "Chocolate Nobre", "Massa Macia"],
+    obs: "Recheio muito cremoso",
+    imageType: "nutella",
+    videoUrl: "https://www.youtube.com/embed/CWvg2NWbH0I",
   },
   {
-    id: 11,
-    category: 'Tradicionais',
-    subcategory: 'Nigiri',
-    name: 'Nigiri Kani',
-    description: 'Suavidade e sabor. Bastão de kani premium sobre arroz temperado.',
-    price: '18,90',
-    tag: 'Leve',
-    profile: ['fresco'],
-    ingredients: ['Kani-Kama', 'Arroz Shari', 'Nori (cinta)'],
-    obs: 'Dupla (2 unidades)',
-    imageType: 'nigiri_kani'
+    id: 3,
+    category: "Cookies Recheados",
+    name: "Choconinho",
+    description:
+      "Cookie de massa de chocolate intenso, macio e bem chocolatudo, recheado com brigadeiro de Ninho cremoso. Um sabor que combina conforto, intensidade e aquele gostinho que dá vontade de repetir.",
+    price: "17,00",
+    tag: "Favorito",
+    profile: ["recheados", "especiais"],
+    ingredients: ["Massa Chocolate Intenso", "Brigadeiro de Ninho", "Cacau"],
+    obs: "Contraste perfeito",
+    imageType: "choconinho",
+    videoUrl: "https://www.youtube.com/embed/xO4-4Mmn0Es",
   },
   {
-    id: 12,
-    category: 'Tradicionais',
-    subcategory: 'Hossomaki',
-    name: 'Hossomaki de Salmão',
-    description: 'O roll fino clássico. Arroz por fora, alga por fora, recheio de salmão. 8 Unidades.',
-    price: '22,00',
-    tag: 'Bestseller',
-    profile: ['fresco'],
-    ingredients: ['Salmão', 'Shari', 'Nori'],
-    obs: '8 Unidades',
-    imageType: 'hossomaki_salmon'
+    id: 4,
+    category: "Especiais",
+    name: "Red Velvet",
+    description:
+      "Massa red velvet aveludada com chocolate branco e recheio cremoso de quatro leites com cream cheese, equilibrando doçura e leve acidez. Um cookie elegante, surpreendente e daqueles que quem prova não se arrepende.",
+    price: "20,00",
+    tag: "Premium",
+    profile: ["especiais"],
+    ingredients: [
+      "Massa Red Velvet",
+      "Chocolate Branco",
+      "Quatro Leites com Cream Cheese",
+    ],
+    obs: "Sabor único",
+    imageType: "red_velvet",
+    videoUrl: "https://www.youtube.com/embed/wcyT3UEyAKo",
   },
-  {
-    id: 13,
-    category: 'Tradicionais',
-    subcategory: 'Hossomaki',
-    name: 'Hossomaki de Pepino',
-    description: 'Kappa Maki. Refrescante, crocante e totalmente vegetariano. 8 Unidades.',
-    price: '18,00',
-    tag: 'Vegetariano',
-    profile: ['fresco'],
-    ingredients: ['Pepino Japonês', 'Gergelim', 'Shari', 'Nori'],
-    obs: '8 Unidades',
-    imageType: 'hossomaki_cucumber'
-  },
-  {
-    id: 14,
-    category: 'Tradicionais',
-    subcategory: 'Uramaki',
-    name: 'Uramaki Califórnia',
-    description: 'Arroz por fora com gergelim. Recheio leve de manga, kani e pepino. 8 Unidades.',
-    price: '24,00',
-    tag: 'Agridoce',
-    profile: ['fresco'],
-    ingredients: ['Manga', 'Kani', 'Pepino', 'Gergelim', 'Arroz'],
-    obs: '8 Unidades',
-    imageType: 'uramaki_california'
-  },
-  {
-    id: 15,
-    category: 'Tradicionais',
-    subcategory: 'Uramaki',
-    name: 'Uramaki Filadélfia',
-    description: 'O favorito. Salmão e cream cheese envoltos em arroz com gergelim. 8 Unidades.',
-    price: '28,00',
-    tag: 'Favorito',
-    profile: ['fresco'],
-    ingredients: ['Salmão', 'Cream Cheese', 'Arroz', 'Gergelim'],
-    obs: '8 Unidades',
-    imageType: 'uramaki_phila'
-  },
-
-  // --- HOT (Perfil Hot) ---
-  {
-    id: 20,
-    category: 'Hot',
-    name: 'Hot Philadelphia',
-    description: 'O roll empanado mais amado. Salmão e cream cheese, frito até a perfeição. 8 Unidades.',
-    price: '29,90',
-    tag: 'Quente',
-    profile: ['hot'],
-    ingredients: ['Salmão', 'Cream Cheese', 'Panko', 'Tarê', 'Cebolinha'],
-    obs: '8 Unidades • Crocante',
-    imageType: 'hot_phila'
-  }
 ];

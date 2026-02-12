@@ -1,17 +1,21 @@
 // src/types/Product.ts
-import type { ImageType } from './MenuItem';
 
-// Interface unificada para facilitar o carrinho
+export type ImageType = "nyc" | "choconinho" | "nutella" | "red_velvet";
+
 export interface Product {
-  id: string | number;
-  name: string;
-  price: string;
-  description: string;
+  id: number | string;
   category: string;
+  subcategory?: string;
+  name: string;
+  description: string;
+  price: string;
+  tag?: string;
+  profile: string[];
+  ingredients: string[];
+  obs: string;
   imageType: ImageType;
-  // Novos campos para a UX Rica
-  gallery?: string[]; // Array de URLs para o carrossel
-  videoUrl?: string;  // URL para vídeo demonstrativo
+  videoUrl?: string;
+  gallery?: string[];
   tags?: string[];
 }
 
